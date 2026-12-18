@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:10:17+00:00",
+  "generated_at": "2026-12-18T13:49:58+00:00",
   "pipeline": "daily_ats_job_sync",
   "boards_selected": 0,
   "boards_ok": 0,
@@ -7,7 +7,7 @@
   "europe_jobs_from_ats": 0,
   "wttj": {
     "ok": false,
-    "error": "WTTJ robots.txt disallows its public environment endpoint",
+    "error": "Algolia robots.txt disallows WTTJ public search index",
     "fr_jobs": 0
   },
   "insee_companies_checked": 0,
